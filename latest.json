@@ -1,0 +1,10 @@
+{
+  "version": "0.4.0",
+  "version_code": 4,
+  "min_supported_version": "",
+  "apk_url": "",
+  "sha256": "",
+  "size": 0,
+  "notes": "初始版本，等待 CI 构建首个公开 APK。",
+  "published_at": "2026-12-16T00:00:00Z"
+}
