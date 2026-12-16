@@ -1,10 +1,10 @@
 {
-  "version": "0.5.0",
-  "version_code": 5,
+  "version": "0.5.1",
+  "version_code": 6,
   "min_supported_version": "",
-  "apk_url": "https://github.com/Kunlun-Hub/omail-app-releases/releases/download/v0.5.0/omail-0.5.0.apk",
-  "sha256": "b1386f80d21c42409952707b3660b4d11333204531f4f03a3700456cce744fc3",
-  "size": 55865951,
-  "notes": "临时邮箱 Android v0.5.0",
-  "published_at": "2026-12-16T15:10:15Z"
+  "apk_url": "https://github.com/Kunlun-Hub/omail-app-releases/releases/download/v0.5.1/omail-0.5.1.apk",
+  "sha256": "ace0bc9f9192673ca32ef1794d1361e4b32c28cd75de6116ca076f9c1f371b90",
+  "size": 55931487,
+  "notes": "临时邮箱 Android v0.5.1",
+  "published_at": "2026-12-16T16:08:11Z"
 }
